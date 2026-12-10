@@ -1,0 +1,17 @@
+/data/bronze/
+/data/silver/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+Thumbs.db
+.DS_Store
